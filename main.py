@@ -1,0 +1,5 @@
+x=input("enter your first number:")
+y=input("entre your second number:")
+print(int(x) + int(y) )
+print(int(x) /int(y) )
+print(int(x) *int(y) )
